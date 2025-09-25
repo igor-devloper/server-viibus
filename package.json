@@ -1,0 +1,21 @@
+{
+  "name": "server-vibus",
+  "version": "1.0.0",
+  "description": "Vibus server (upload + OCR + socket.io)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "serialport": "^13.0.0",
+    "sharp": "^0.34.3",
+    "socket.io": "^4.8.1"
+  }
+}
